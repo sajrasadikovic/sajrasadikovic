@@ -4,11 +4,11 @@
 
 I'm a software engineering student. I love learning new skills.
 
-- 🌱 Currently learning: **working with APIs**
-- 🔭 Working on: **Android Studio projects**
+- 🌱 Currently learning: **API integration in web and app development**
+- 🔭 Working on: **Android Studio and sports data analysis projects**
 - 🌍 Languages: **HTML, CSS, Kotlin, Python, SQL // Bosnian, English, German, Italian**
 - 📫 How to reach me: **sajrasadikovic4@gmail.com**
-- ⚡ Fun fact: **My ideas usually become Android Apps.**
+- ⚡ Fun fact: **I enjoy combining my passion for sports with software engineering.**
 
 ## My Skills 🧠
 
